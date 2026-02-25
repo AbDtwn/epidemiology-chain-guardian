@@ -1,0 +1,23 @@
+[project]
+name = "epidemiology-chain-guardian"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/epidemiology-chain-guardian/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.epidemiology-chain-guardian]
+path = "contracts/epidemiology-chain-guardian.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
